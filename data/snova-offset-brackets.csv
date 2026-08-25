@@ -1,0 +1,11 @@
+candidate,attack_column,bracket_low,bracket_high,bracket_width,contains_zero,empty
+SNOVA,Direct,-0.045652,0.135001,0.180653,true,false
+SNOVA,Collision,,,,,true
+SNOVA,MLC,0.227781,0.308775,0.080994,false,false
+SNOVA,Forgery1,-0.070656,0.104288,0.174944,true,false
+SNOVA,Rec1,3.89677,4.025452,0.128682,false,false
+SNOVA,KS,-0.169925,0.830075,1.0,true,false
+SNOVA,Int,-0.045833,0.111522,0.157355,true,false
+SNOVA,LiftRec,,,,,true
+SNOVA,LiftKS,-0.044394,0.32052,0.364914,true,false
+SNOVA,LiftInt,,,,,true

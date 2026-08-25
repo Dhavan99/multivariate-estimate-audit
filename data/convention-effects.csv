@@ -1,0 +1,7 @@
+quantity,bits,basis
+"hash cost constant, spread across the family",0.5,"read off UOV, MAYO, SNOVA specifications"
+"XL offset convention, measured on SNOVA Reconciliation 1",4.0,"family model vs SNOVA Section 5.1, all 11 sets"
+"memory pricing, SNOVA vs UOV, security level I",17.5297,SNOVA collision column recomputed under UOV Sec. 4.1
+"memory pricing, SNOVA vs UOV, security level V",154.639,"same, where SNOVA's 2^167 cap switches formula"
+uov-Is shortfall below the level-I threshold,-0.3,recomputed; UOV states 142.7
+MAYO2 shortfall below the level-I threshold,-1.9534,recomputed; MAYO states 2^141

@@ -1,0 +1,387 @@
+candidate,parameter_set,security_level,source_table,attack_column,regime,published_log2_gates,recomputed_log2_gates,deviation_bits,entry_verdict,column_status
+UOV,uov-Ip,,Table 5,collision,classical,191,190.9297,-0.0703,reproduces,resolved
+UOV,uov-Ip,,Table 5,direct,classical,145,145.5898,0.5898,reproduces,resolved
+UOV,uov-Ip,,Table 5,kipnis-shamir,classical,218,218.1481,0.1481,reproduces,resolved
+UOV,uov-Ip,,Table 5,intersection,classical,166,165.699,-0.301,reproduces,resolved
+UOV,uov-Is,,Table 5,collision,classical,143,142.7,-0.3,reproduces,resolved
+UOV,uov-Is,,Table 5,direct,classical,165,165.1778,0.1778,reproduces,resolved
+UOV,uov-Is,,Table 5,kipnis-shamir,classical,154,153.6713,-0.3287,reproduces,resolved
+UOV,uov-Is,,Table 5,intersection,classical,176,176.2134,0.2134,reproduces,resolved
+UOV,uov-III,,Table 5,collision,classical,303,303.285,0.285,reproduces,resolved
+UOV,uov-III,,Table 5,direct,classical,218,217.9484,-0.0516,reproduces,resolved
+UOV,uov-III,,Table 5,kipnis-shamir,classical,348,348.1534,0.1534,reproduces,resolved
+UOV,uov-III,,Table 5,intersection,classical,250,249.9437,-0.0563,reproduces,resolved
+UOV,uov-V,,Table 5,collision,classical,399,399.4925,0.4925,reproduces,resolved
+UOV,uov-V,,Table 5,direct,classical,278,277.8642,-0.1358,reproduces,resolved
+UOV,uov-V,,Table 5,kipnis-shamir,classical,445,445.2935,0.2935,reproduces,resolved
+UOV,uov-V,,Table 5,intersection,classical,312,311.5812,-0.4188,reproduces,resolved
+MAYO,MAYO1,,Table 5.1,kipnis-shamir,classical,303,303.1635,0.1635,reproduces,resolved
+MAYO,MAYO1,,Table 5.1,reconciliation,classical,197,197.2861,0.2861,reproduces,resolved
+MAYO,MAYO1,,Table 5.1,intersection,classical,355,354.5285,-0.4715,reproduces,resolved
+MAYO,MAYO1,,Table 5.1,direct,classical,156,155.6832,-0.3168,reproduces,resolved
+MAYO,MAYO1,,Table 5.1,claw-finding,classical,169,169.1893,0.1893,reproduces,resolved
+MAYO,MAYO2,,Table 5.1,kipnis-shamir,classical,211,210.9215,-0.0785,reproduces,resolved
+MAYO,MAYO2,,Table 5.1,reconciliation,classical,167,167.2464,0.2464,reproduces,resolved
+MAYO,MAYO2,,Table 5.1,intersection,classical,228,227.582,-0.418,reproduces,resolved
+MAYO,MAYO2,,Table 5.1,direct,classical,155,155.0801,0.0801,reproduces,resolved
+MAYO,MAYO2,,Table 5.1,claw-finding,classical,141,141.0466,0.0466,reproduces,resolved
+MAYO,MAYO3,,Table 5.1,kipnis-shamir,classical,416,416.4413,0.4413,reproduces,resolved
+MAYO,MAYO3,,Table 5.1,reconciliation,classical,262,261.8759,-0.1241,reproduces,resolved
+MAYO,MAYO3,,Table 5.1,intersection,classical,482,481.7562,-0.2438,reproduces,resolved
+MAYO,MAYO3,,Table 5.1,direct,classical,224,224.1626,0.1626,reproduces,resolved
+MAYO,MAYO3,,Table 5.1,claw-finding,classical,229,229.424,0.424,reproduces,resolved
+MAYO,MAYO5,,Table 5.1,kipnis-shamir,classical,546,545.5169,-0.4831,reproduces,resolved
+MAYO,MAYO5,,Table 5.1,reconciliation,classical,334,333.5483,-0.4517,reproduces,resolved
+MAYO,MAYO5,,Table 5.1,intersection,classical,629,629.0083,0.0083,reproduces,resolved
+MAYO,MAYO5,,Table 5.1,direct,classical,296,296.013,0.013,reproduces,resolved
+MAYO,MAYO5,,Table 5.1,claw-finding,classical,298,297.6214,-0.3786,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,claw-finding,classical,201,201.4382,0.4382,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,kipnis-shamir,classical,718,718.3735,0.3735,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,reconciliation,classical,164,164.4851,0.4851,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,intersection,classical,460,460.3066,0.3066,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,wxl,classical,160,160.2817,0.2817,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,pxl,classical,150,150.4384,0.4384,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,rectangular-minrank,classical,158,,,not evaluated,unresolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,rectangular-minrank,quantum,158,,,not evaluated,unresolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 15,kipnis-shamir,classical,736,735.5864,-0.4136,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 15,reconciliation,classical,421,420.97,-0.03,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 15,intersection,classical,772,772.4042,0.4042,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,claw-finding,quantum,201,201.4382,0.4382,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,pxl,quantum,128,128.0354,0.0354,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,kipnis-shamir,quantum,372,372.4336,0.4336,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,reconciliation,quantum,164,164.0092,0.0092,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,intersection,quantum,282,282.0951,0.0951,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 14,wxl,quantum,132,,,reproduces,unresolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 15,kipnis-shamir,quantum,383,382.6579,-0.3421,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 15,reconciliation,quantum,348,347.7647,-0.2353,reproduces,resolved
+QR-UOV,"(127, 156, 54, 3)",I,Table 15,intersection,quantum,527,527.268,0.268,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,claw-finding,classical,155,154.5046,-0.4954,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,kipnis-shamir,classical,1793,1792.5691,-0.4309,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,reconciliation,classical,148,148.4072,0.4072,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,intersection,classical,1641,1640.9891,-0.0109,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,wxl,classical,184,184.921,0.921,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,pxl,classical,201,201.3415,0.3415,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,rectangular-minrank,classical,157,,,not evaluated,unresolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,rectangular-minrank,quantum,157,,,not evaluated,unresolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 15,kipnis-shamir,classical,1825,1824.6901,-0.3099,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 15,reconciliation,classical,1350,1350.1117,0.1117,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 15,intersection,classical,2089,2088.6699,-0.3301,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,claw-finding,quantum,155,154.5046,-0.4954,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,pxl,quantum,136,135.9667,-0.0333,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,kipnis-shamir,quantum,908,908.2523,0.2523,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,reconciliation,quantum,148,148.4072,0.4072,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,intersection,quantum,869,868.9665,-0.0335,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 14,wxl,quantum,105,111.62,6.62,does not reproduce,unresolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 15,kipnis-shamir,quantum,928,927.7402,-0.2598,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 15,reconciliation,quantum,891,890.6566,-0.3434,reproduces,resolved
+QR-UOV,"(7, 740, 100, 10)",I,Table 15,intersection,quantum,1140,1139.8322,-0.1678,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,claw-finding,classical,162,162.0039,0.0039,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,kipnis-shamir,classical,531,531.4507,0.4507,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,reconciliation,classical,151,150.8667,-0.1333,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,intersection,classical,343,342.7539,-0.2461,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,wxl,classical,163,162.7846,-0.2154,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,pxl,classical,152,151.634,-0.366,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,rectangular-minrank,classical,153,,,not evaluated,unresolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,rectangular-minrank,quantum,153,,,not evaluated,unresolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 15,kipnis-shamir,classical,545,544.62,-0.38,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 15,reconciliation,classical,408,407.7683,-0.2317,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 15,intersection,classical,666,666.1974,0.1974,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,claw-finding,quantum,162,162.0039,0.0039,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,pxl,quantum,127,126.5721,-0.4279,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,kipnis-shamir,quantum,279,278.7867,-0.2133,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,reconciliation,quantum,151,150.8667,-0.1333,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,intersection,quantum,224,223.8532,-0.1468,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 14,wxl,quantum,117,121.21,4.21,does not reproduce,unresolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 15,kipnis-shamir,quantum,287,287.0018,0.0018,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 15,reconciliation,quantum,314,313.5615,-0.4385,reproduces,resolved
+QR-UOV,"(31, 165, 60, 3)",I,Table 15,intersection,quantum,450,449.7227,-0.2773,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,claw-finding,classical,187,186.8861,-0.1139,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,kipnis-shamir,classical,2600,2599.6871,-0.3129,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,reconciliation,classical,152,151.8737,-0.1263,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,intersection,classical,2415,2415.0189,0.0189,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,wxl,classical,164,163.9837,-0.0163,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,pxl,classical,162,162.1776,0.1776,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,rectangular-minrank,classical,157,,,not evaluated,unresolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,rectangular-minrank,quantum,157,,,not evaluated,unresolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 15,kipnis-shamir,classical,2651,2651.043,0.043,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 15,reconciliation,classical,1368,1367.708,-0.292,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 15,intersection,classical,2788,2787.7075,-0.2925,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,claw-finding,quantum,187,186.8861,-0.1139,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,pxl,quantum,134,134.4674,0.4674,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,kipnis-shamir,quantum,1312,1311.5961,-0.4039,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,reconciliation,quantum,152,151.8737,-0.1263,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,intersection,quantum,1251,1250.7828,-0.2172,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 14,wxl,quantum,111,112.97,1.97,does not reproduce,unresolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 15,kipnis-shamir,quantum,1341,1340.6581,-0.3419,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 15,reconciliation,quantum,1038,1038.3828,0.3828,reproduces,resolved
+QR-UOV,"(31, 600, 70, 10)",I,Table 15,intersection,quantum,1528,1528.4832,0.4832,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,claw-finding,classical,286,285.5676,-0.4324,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,kipnis-shamir,classical,1056,1055.9524,-0.0476,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,reconciliation,classical,231,231.193,0.193,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,intersection,classical,653,652.526,-0.474,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,wxl,classical,222,221.5032,-0.4968,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,pxl,classical,211,210.5729,-0.4271,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,rectangular-minrank,classical,219,,,not evaluated,unresolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,rectangular-minrank,quantum,219,,,not evaluated,unresolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 15,kipnis-shamir,classical,1073,1073.1654,0.1654,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 15,reconciliation,classical,596,595.7337,-0.2663,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 15,intersection,classical,1115,1114.9127,-0.0873,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,claw-finding,quantum,286,285.5676,-0.4324,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,pxl,quantum,180,180.4394,0.4394,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,kipnis-shamir,quantum,542,542.2841,0.2841,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,reconciliation,quantum,227,227.4144,0.4144,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,intersection,quantum,390,390.4503,0.4503,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 14,wxl,quantum,182,,,reproduces,unresolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 15,kipnis-shamir,quantum,553,552.5084,-0.4916,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 15,reconciliation,quantum,491,490.9302,-0.0698,reproduces,resolved
+QR-UOV,"(127, 228, 78, 3)",III,Table 15,intersection,quantum,753,753.2851,0.2851,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,claw-finding,classical,211,210.8944,-0.1056,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,kipnis-shamir,classical,2693,2692.8643,-0.1357,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,reconciliation,classical,219,218.5355,-0.4645,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,intersection,classical,2452,2452.0273,0.0273,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,wxl,classical,262,262.4778,0.4778,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,pxl,classical,283,282.8534,-0.1466,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,rectangular-minrank,classical,229,,,not evaluated,unresolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,rectangular-minrank,quantum,229,,,not evaluated,unresolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 15,kipnis-shamir,classical,2725,2724.9854,-0.0146,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 15,reconciliation,classical,1980,1980.4558,0.4558,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 15,intersection,classical,3088,3087.5875,-0.4125,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,claw-finding,quantum,211,210.8944,-0.1056,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,pxl,quantum,188,188.465,0.465,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,kipnis-shamir,quantum,1359,1359.3708,0.3708,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,reconciliation,quantum,219,218.5355,-0.4645,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,intersection,quantum,1287,1286.975,-0.025,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 14,wxl,quantum,152,157.59,5.59,does not reproduce,unresolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 15,kipnis-shamir,quantum,1379,1378.8587,-0.1413,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 15,reconciliation,quantum,1302,1301.6704,-0.3296,reproduces,resolved
+QR-UOV,"(7, 1100, 140, 10)",III,Table 15,intersection,quantum,1673,1672.7703,-0.2297,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,claw-finding,classical,229,229.1536,0.1536,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,kipnis-shamir,classical,801,801.1215,0.1215,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,reconciliation,classical,221,220.8886,-0.1114,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,intersection,classical,508,508.4702,0.4702,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,wxl,classical,226,226.3056,0.3056,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,pxl,classical,215,215.3644,0.3644,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,rectangular-minrank,classical,220,,,not evaluated,unresolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,rectangular-minrank,quantum,220,,,not evaluated,unresolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 15,kipnis-shamir,classical,814,814.2908,0.2908,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 15,reconciliation,classical,591,590.5578,-0.4422,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 15,intersection,classical,980,979.6487,-0.3513,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,claw-finding,quantum,229,229.1536,0.1536,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,pxl,quantum,180,179.6541,-0.3459,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,kipnis-shamir,quantum,415,414.6942,-0.3058,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,reconciliation,quantum,220,219.5298,-0.4702,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,intersection,quantum,323,322.6879,-0.3121,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 14,wxl,quantum,171,,,reproduces,unresolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 15,kipnis-shamir,quantum,423,422.9093,-0.0907,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 15,reconciliation,quantum,451,450.5504,-0.4496,reproduces,resolved
+QR-UOV,"(31, 246, 87, 3)",III,Table 15,intersection,quantum,653,652.9984,-0.0016,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,claw-finding,classical,261,261.4563,0.4563,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,kipnis-shamir,classical,3890,3889.8365,-0.1635,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,reconciliation,classical,216,216.4903,0.4903,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,intersection,classical,3585,3584.6542,-0.3458,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,wxl,classical,235,234.6576,-0.3424,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,pxl,classical,232,232.4962,0.4962,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,rectangular-minrank,classical,223,,,not evaluated,unresolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,rectangular-minrank,quantum,223,,,not evaluated,unresolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 15,kipnis-shamir,classical,3941,3941.1923,0.1923,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 15,reconciliation,classical,2001,2000.7925,-0.2075,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 15,intersection,classical,4129,4128.9565,-0.0435,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,claw-finding,quantum,261,261.4563,0.4563,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,pxl,quantum,193,193.4975,0.4975,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,kipnis-shamir,quantum,1958,1957.6999,-0.3001,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,reconciliation,quantum,216,216.4903,0.4903,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,intersection,quantum,1851,1850.6855,-0.3145,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 14,wxl,quantum,164,,,reproduces,unresolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 15,kipnis-shamir,quantum,1987,1986.7619,-0.2381,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 15,reconciliation,quantum,1516,1515.6649,-0.3351,reproduces,resolved
+QR-UOV,"(31, 890, 100, 10)",III,Table 15,intersection,quantum,2250,2249.8288,-0.1712,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,claw-finding,classical,380,380.1293,0.1293,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,kipnis-shamir,classical,1414,1414.0907,0.0907,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,reconciliation,classical,291,290.6619,-0.3381,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,intersection,classical,851,851.3839,0.3839,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,wxl,classical,288,287.9547,-0.0453,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,pxl,classical,279,278.9242,-0.0758,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,rectangular-minrank,classical,277,,,not evaluated,unresolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,rectangular-minrank,quantum,277,,,not evaluated,unresolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 15,kipnis-shamir,classical,1431,1431.3037,0.3037,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 15,reconciliation,classical,782,782.1215,0.1215,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 15,intersection,classical,1477,1477.3677,0.3677,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,claw-finding,quantum,380,380.1293,0.1293,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,pxl,quantum,238,237.5184,-0.4816,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,kipnis-shamir,quantum,722,722.2109,0.2109,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,reconciliation,quantum,289,289.4208,0.4208,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,intersection,quantum,505,505.4441,0.4441,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 14,wxl,quantum,237,,,reproduces,unresolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 15,kipnis-shamir,quantum,732,732.4352,0.4352,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 15,reconciliation,quantum,644,643.7791,-0.2209,reproduces,resolved
+QR-UOV,"(127, 306, 105, 3)",V,Table 15,intersection,quantum,997,996.7278,-0.2722,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,claw-finding,classical,281,281.2986,0.2986,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,kipnis-shamir,classical,3649,3649.1273,0.1273,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,reconciliation,classical,277,276.5251,-0.4749,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,intersection,classical,3291,3291.3328,0.3328,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,wxl,classical,354,354.9016,0.9016,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,pxl,classical,384,384.4015,0.4015,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,rectangular-minrank,classical,287,,,not evaluated,unresolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,rectangular-minrank,quantum,287,,,not evaluated,unresolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 15,kipnis-shamir,classical,3681,3681.2484,0.2484,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 15,reconciliation,classical,2661,2660.9034,-0.0966,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 15,intersection,classical,4167,4166.5058,-0.4942,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,claw-finding,quantum,281,281.2986,0.2986,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,pxl,quantum,253,253.3238,0.3238,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,kipnis-shamir,quantum,1838,1838.3834,0.3834,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,reconciliation,quantum,277,276.5251,-0.4749,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,intersection,quantum,1719,1719.214,0.214,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 14,wxl,quantum,213,215.36,2.36,does not reproduce,unresolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 15,kipnis-shamir,quantum,1858,1857.8713,-0.1287,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 15,reconciliation,quantum,1745,1744.9264,-0.0736,reproduces,resolved
+QR-UOV,"(7, 1490, 190, 10)",V,Table 15,intersection,quantum,2253,2252.6101,-0.3899,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,claw-finding,classical,296,296.2302,0.2302,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,kipnis-shamir,classical,1055,1055.3453,0.3453,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,reconciliation,classical,283,282.7608,-0.2392,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,intersection,classical,658,658.4605,0.4605,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,wxl,classical,286,286.1866,0.1866,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,pxl,classical,279,279.3839,0.3839,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,rectangular-minrank,classical,279,,,not evaluated,unresolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,rectangular-minrank,quantum,279,,,not evaluated,unresolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 15,kipnis-shamir,classical,1069,1068.5146,-0.4854,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 15,reconciliation,classical,763,763.2554,0.2554,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 15,intersection,classical,1278,1277.6008,-0.3992,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,claw-finding,quantum,296,296.2302,0.2302,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,pxl,quantum,232,232.073,0.073,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,kipnis-shamir,quantum,543,542.586,-0.414,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,reconciliation,quantum,280,280.3807,0.3807,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,intersection,quantum,413,413.2277,0.2277,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 14,wxl,quantum,218,,,reproduces,unresolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 15,kipnis-shamir,quantum,551,550.8011,-0.1989,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 15,reconciliation,quantum,581,581.3532,0.3532,reproduces,resolved
+QR-UOV,"(31, 324, 114, 3)",V,Table 15,intersection,quantum,848,848.189,0.189,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,claw-finding,classical,311,311.1298,0.1298,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,kipnis-shamir,classical,4931,4931.2698,0.2698,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,reconciliation,classical,283,282.9908,-0.0092,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,intersection,classical,4540,4540.0201,0.0201,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,wxl,classical,280,279.6474,-0.3526,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,pxl,classical,275,275.452,0.452,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,rectangular-minrank,classical,290,,,not evaluated,unresolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,rectangular-minrank,quantum,290,,,not evaluated,unresolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 15,kipnis-shamir,classical,4983,4982.6257,-0.3743,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 15,reconciliation,classical,2502,2501.6362,-0.3638,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 15,intersection,classical,5201,5200.8128,-0.1872,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,claw-finding,quantum,311,311.1298,0.1298,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,pxl,quantum,230,229.95,-0.05,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,kipnis-shamir,quantum,2479,2478.9427,-0.0573,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,reconciliation,quantum,283,282.9908,-0.0092,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,intersection,quantum,2335,2335.4027,0.4027,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 14,wxl,quantum,197,,,reproduces,unresolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 15,kipnis-shamir,quantum,2508,2508.0046,0.0046,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 15,reconciliation,quantum,1893,1892.7558,-0.2442,reproduces,resolved
+QR-UOV,"(31, 1120, 120, 10)",V,Table 15,intersection,quantum,2820,2820.1196,0.1196,reproduces,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 8,direct,classical,165,165.0457,0.0457,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 8,direct,classical,171,171.6222,0.6222,reproduces,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 8,direct,classical,184,184.111,0.111,reproduces,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 8,direct,classical,234,234.5567,0.5567,reproduces,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 8,direct,classical,226,226.1074,0.1074,reproduces,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 8,direct,classical,287,287.7406,0.7406,reproduces,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 8,direct,classical,281,281.1597,0.1597,reproduces,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 8,direct,classical,302,302.5101,0.5101,reproduces,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 8,direct,classical,302,302.5101,0.5101,reproduces,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 8,direct,classical,350,350.865,0.865,reproduces,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 8,direct,classical,334,334.2367,0.2367,reproduces,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 8,collision,classical,168,168.2734,0.2734,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 8,collision,classical,176,176.3147,0.3147,reproduces,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 8,collision,classical,192,192.3907,0.3907,reproduces,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 8,collision,classical,248,250.0,2.0,does not reproduce,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 8,collision,classical,244,246.0,2.0,does not reproduce,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 8,collision,classical,360,362.0,2.0,does not reproduce,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 8,collision,classical,348,350.0,2.0,does not reproduce,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 8,collision,classical,376,378.0,2.0,does not reproduce,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 8,collision,classical,388,390.0,2.0,does not reproduce,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 8,collision,classical,488,490.0,2.0,does not reproduce,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 8,collision,classical,448,450.0,2.0,does not reproduce,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 8,mlc,classical,158,157.8424,-0.1576,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 8,mlc,classical,166,165.7771,-0.2229,reproduces,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 8,mlc,classical,182,181.9968,-0.0032,reproduces,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 8,mlc,classical,222,222.6912,0.6912,reproduces,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 8,mlc,classical,220,220.6678,0.6678,reproduces,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 8,mlc,classical,279,278.9919,-0.0081,reproduces,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 8,mlc,classical,273,272.7722,-0.2278,reproduces,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 8,mlc,classical,287,287.2993,0.2993,reproduces,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 8,mlc,classical,293,293.3317,0.3317,reproduces,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 8,mlc,classical,343,343.6325,0.6325,reproduces,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 8,mlc,classical,323,323.1709,0.1709,reproduces,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 8,forgery-1,classical,188,188.276,0.276,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 8,forgery-1,classical,217,217.4515,0.4515,reproduces,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 8,forgery-1,classical,219,219.7982,0.7982,reproduces,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 8,forgery-1,classical,264,264.7497,0.7497,reproduces,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 8,forgery-1,classical,249,249.8957,0.8957,reproduces,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 8,forgery-1,classical,361,361.0839,0.0839,reproduces,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 8,forgery-1,classical,435,435.0792,0.0792,reproduces,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 8,forgery-1,classical,344,344.0707,0.0707,reproduces,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 8,forgery-1,classical,333,333.349,0.349,reproduces,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 8,forgery-1,classical,392,392.6851,0.6851,reproduces,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 8,forgery-1,classical,517,517.6723,0.6723,reproduces,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 9,reconciliation-1,classical,203,199.6222,-3.3778,does not reproduce,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 9,reconciliation-1,classical,200,196.8729,-3.1271,does not reproduce,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 9,reconciliation-1,classical,269,265.8844,-3.1156,does not reproduce,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 9,reconciliation-1,classical,297,293.1316,-3.8684,does not reproduce,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 9,reconciliation-1,classical,438,434.2138,-3.7862,does not reproduce,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 9,reconciliation-1,classical,387,383.7223,-3.2777,does not reproduce,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 9,reconciliation-1,classical,281,277.9745,-3.0255,does not reproduce,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 9,reconciliation-1,classical,389,385.1032,-3.8968,does not reproduce,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 9,reconciliation-1,classical,574,570.7404,-3.2596,does not reproduce,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 9,reconciliation-1,classical,695,691.468,-3.532,does not reproduce,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 9,reconciliation-1,classical,334,330.1882,-3.8118,does not reproduce,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 9,kipnis-shamir,classical,165,165.1699,0.1699,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 9,kipnis-shamir,classical,209,209.1699,0.1699,reproduces,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 9,kipnis-shamir,classical,309,309.1699,0.1699,reproduces,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 9,kipnis-shamir,classical,253,253.1699,0.1699,reproduces,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 9,kipnis-shamir,classical,461,461.1699,0.1699,reproduces,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 9,kipnis-shamir,classical,469,469.1699,0.1699,reproduces,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 9,kipnis-shamir,classical,385,385.1699,0.1699,reproduces,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 9,kipnis-shamir,classical,341,341.1699,0.1699,reproduces,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 9,kipnis-shamir,classical,617,617.1699,0.1699,reproduces,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 9,kipnis-shamir,classical,805,805.1699,0.1699,reproduces,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 9,kipnis-shamir,classical,465,465.1699,0.1699,reproduces,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 9,intersection,classical,153,153.7587,0.7587,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 9,intersection,classical,221,221.6111,0.6111,reproduces,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 9,intersection,classical,353,353.1864,0.1864,reproduces,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 9,intersection,classical,221,221.1801,0.1801,reproduces,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 9,intersection,classical,529,529.5272,0.5272,reproduces,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 9,intersection,classical,506,506.8885,0.8885,reproduces,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 9,intersection,classical,412,412.8813,0.8813,reproduces,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 9,intersection,classical,288,288.0458,0.0458,reproduces,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 9,intersection,classical,690,690.2306,0.2306,reproduces,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 9,intersection,classical,922,922.5101,0.5101,reproduces,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 9,intersection,classical,494,494.8049,0.8049,reproduces,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 10,lifting-reconciliation,classical,196,196.0466,0.0466,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 10,lifting-reconciliation,classical,195,194.9705,-0.0295,reproduces,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 10,lifting-reconciliation,classical,319,308.2914,-10.7086,does not reproduce,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 10,lifting-reconciliation,classical,289,283.6626,-5.3374,does not reproduce,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 10,lifting-reconciliation,classical,510,505.5614,-4.4386,does not reproduce,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 10,lifting-reconciliation,classical,425,421.1771,-3.8229,does not reproduce,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 10,lifting-reconciliation,classical,320,308.9265,-11.0735,does not reproduce,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 10,lifting-reconciliation,classical,376,376.0682,0.0682,reproduces,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 10,lifting-reconciliation,classical,655,650.1296,-4.8704,does not reproduce,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 10,lifting-reconciliation,classical,785,780.0122,-4.9878,does not reproduce,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 10,lifting-reconciliation,classical,384,373.1581,-10.8419,does not reproduce,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 10,lifting-kipnis-shamir,classical,167,167.0875,0.0875,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 10,lifting-kipnis-shamir,classical,212,212.2288,0.2288,reproduces,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 10,lifting-kipnis-shamir,classical,313,313.0444,0.0444,reproduces,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 10,lifting-kipnis-shamir,classical,255,255.0875,0.0875,reproduces,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 10,lifting-kipnis-shamir,classical,464,464.2288,0.2288,reproduces,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 10,lifting-kipnis-shamir,classical,473,473.0444,0.0444,reproduces,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 10,lifting-kipnis-shamir,classical,389,389.6795,0.6795,reproduces,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 10,lifting-kipnis-shamir,classical,343,343.0875,0.0875,reproduces,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 10,lifting-kipnis-shamir,classical,620,620.2288,0.2288,reproduces,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 10,lifting-kipnis-shamir,classical,809,809.0444,0.0444,reproduces,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 10,lifting-kipnis-shamir,classical,469,469.6795,0.6795,reproduces,resolved
+SNOVA,"(37, 17, 16, 2)",I,Table 10,lifting-intersection,classical,157,157.6643,0.6643,reproduces,resolved
+SNOVA,"(25, 8, 16, 3)",I,Table 10,lifting-intersection,classical,275,250.8838,-24.1162,does not reproduce,resolved
+SNOVA,"(24, 5, 16, 4)",I,Table 10,lifting-intersection,classical,510,482.3277,-27.6723,does not reproduce,resolved
+SNOVA,"(56, 25, 16, 2)",III,Table 10,lifting-intersection,classical,289,230.3125,-58.6875,does not reproduce,resolved
+SNOVA,"(49, 11, 16, 3)",III,Table 10,lifting-intersection,classical,510,673.4719,163.4719,does not reproduce,resolved
+SNOVA,"(37, 8, 16, 4)",III,Table 10,lifting-intersection,classical,425,687.6993,262.6993,does not reproduce,resolved
+SNOVA,"(24, 5, 16, 5)",III,Table 10,lifting-intersection,classical,623,586.9628,-36.0372,does not reproduce,resolved
+SNOVA,"(75, 33, 16, 2)",V,Table 10,lifting-intersection,classical,302,302.3332,0.3332,reproduces,resolved
+SNOVA,"(66, 15, 16, 3)",V,Table 10,lifting-intersection,classical,918,876.8197,-41.1803,does not reproduce,resolved
+SNOVA,"(60, 10, 16, 4)",V,Table 10,lifting-intersection,classical,1319,1281.1751,-37.8249,does not reproduce,resolved
+SNOVA,"(29, 6, 16, 5)",V,Table 10,lifting-intersection,classical,734,697.8073,-36.1927,does not reproduce,resolved

@@ -1,0 +1,48 @@
+{
+  "title": "Recomputation of the published security estimates of four NIST multivariate signature candidates (UOV, MAYO, QR-UOV, SNOVA)",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "description": "<p>Every multivariate candidate in NIST's additional-signature process publishes attack complexities in log<sub>2</sub>(gates) against the same thresholds of 2<sup>143</sup>, 2<sup>207</sup> and 2<sup>272</sup>, and those figures are read as comparable across candidates. This deposit records what happens when each candidate's own cost formulas are reimplemented from its specification text and its published tables are recomputed.</p><p><strong>Contents.</strong> <code>audited-entries.csv</code> — 386 rows, one per published entry, with the value the specification prints, the value its printed formula yields, the deviation in bits, a per-entry verdict and a per-column status. <code>snova-offset-brackets.csv</code> — the interval of constant offsets consistent with every parameter set, per SNOVA column, which distinguishes a convention difference from an arithmetic error. <code>convention-effects.csv</code> — the measured size of the three cost conventions on which the candidates diverge. The estimator that produces all three, and a test suite pinning every numerical claim, are included.</p><p><strong>Findings.</strong> UOV and MAYO reproduce completely, including every internal optimisation parameter they publish. QR-UOV reproduces at 211 of 216 evaluable entries. SNOVA is the sole outlier, with four of ten closed-form columns defective; two columns of that one document are reproduced only by mutually incompatible cost models. No candidate is shown to be insecure: swapping the memory convention between candidates changes no verdict for any parameter set, while moving every published figure by more than the margins on which two candidates' level-I claims turn.</p><p><strong>Provenance.</strong> Nothing is transcribed by hand. The published values come from the tables the estimator compares against; the recomputed values come from the estimator, so the deposit cannot disagree with the article. Source specifications are the Round-2 submission documents as published on NIST's Post-Quantum Cryptography project pages; Round-3 documents were not public when this audit was performed.</p>",
+  "creators": [
+    {
+      "name": "Arjampudi, Dhavan",
+      "affiliation": "Andhra University, Visakhapatnam, India"
+    },
+    {
+      "name": "Ramana, K. Venkata",
+      "affiliation": "Andhra University, Visakhapatnam, India"
+    },
+    {
+      "name": "Begum, Tahera",
+      "affiliation": "Andhra University, Visakhapatnam, India"
+    },
+    {
+      "name": "Relli, Jeya",
+      "affiliation": "Andhra University, Visakhapatnam, India"
+    }
+  ],
+  "keywords": [
+    "post-quantum cryptography",
+    "multivariate cryptography",
+    "digital signatures",
+    "security estimation",
+    "reproducibility",
+    "NIST standardization",
+    "unbalanced oil and vinegar",
+    "UOV",
+    "MAYO",
+    "QR-UOV",
+    "SNOVA"
+  ],
+  "notes": "Add an ORCID to each creator before the first release; Zenodo links them to author profiles. Once the article has a DOI, add it to related_identifiers with relation isSupplementTo and cut a new release so the deposit points at the paper. This file is read by Zenodo's GitHub integration at release time, so it must be committed before the tag.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Dhavan99/multivariate-estimate-audit",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

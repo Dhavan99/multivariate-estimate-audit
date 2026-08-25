@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset or the estimator that produces it, please cite
+  the archived deposit. Add the article once it has a DOI.
+title: >-
+  Recomputation of the published security estimates of four NIST multivariate
+  signature candidates (UOV, MAYO, QR-UOV, SNOVA)
+type: dataset
+abstract: >-
+  Every multivariate candidate in NIST's additional-signature process publishes
+  attack complexities in log2(gates) against the same thresholds, and those
+  figures are read as comparable across candidates. This deposit records what
+  happens when each candidate's own cost formulas are reimplemented from its
+  specification text and its published tables are recomputed: 362 audited
+  entries with the published value, the recomputed value, the deviation and a
+  verdict; the offset bracket for each of SNOVA's ten closed-form columns; and
+  the measured size of the cost conventions on which the candidates diverge.
+  UOV and MAYO reproduce completely, QR-UOV at 211 of 216 evaluable entries,
+  and SNOVA is the sole outlier with four of ten closed-form columns defective.
+  It also contains the estimator that produces all of it and a test suite
+  pinning every numerical claim.
+
+authors:
+  # ORCIDs are omitted rather than guessed. Add `orcid: https://orcid.org/...`
+  # under each author before depositing; Zenodo links them to author profiles.
+  - family-names: Arjampudi
+    given-names: Dhavan
+    affiliation: Andhra University, Visakhapatnam, India
+    email: dhavanarjampudi99@gmail.com
+  - family-names: Ramana
+    given-names: K. Venkata
+    affiliation: Andhra University, Visakhapatnam, India
+  - family-names: Begum
+    given-names: Tahera
+    affiliation: Andhra University, Visakhapatnam, India
+  - family-names: Relli
+    given-names: Jeya
+    affiliation: Andhra University, Visakhapatnam, India
+
+keywords:
+  - post-quantum cryptography
+  - multivariate cryptography
+  - digital signatures
+  - security estimation
+  - reproducibility
+  - NIST standardization
+  - UOV
+  - MAYO
+  - QR-UOV
+  - SNOVA
+
+license: CC-BY-4.0
+repository-code: https://github.com/Dhavan99/multivariate-estimate-audit
+
+# Fill in once the article is accepted, then re-release so Zenodo picks it up.
+# preferred-citation:
+#   type: article
+#   title: >-
+#     Hybrid Wiedemann-XL Cost Conventions over Finite Fields: A Reproduction
+#     Audit of Four Multivariate Signature Specifications
+#   journal: Finite Fields and Their Applications
+#   year: 2026
+#   doi: 10.xxxx/xxxxx
+#   authors:
+#     - family-names: Arjampudi
+#       given-names: Dhavan

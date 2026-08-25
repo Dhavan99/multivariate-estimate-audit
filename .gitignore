@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+# Written by `make figures`: the article's tables and figures, regenerated on
+# demand from the estimator. Reproducible output, not source.
+generated/
