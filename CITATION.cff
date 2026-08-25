@@ -21,12 +21,13 @@ abstract: >-
   pinning every numerical claim.
 
 authors:
-  # ORCIDs are omitted rather than guessed. Add `orcid: https://orcid.org/...`
-  # under each author before depositing; Zenodo links them to author profiles.
+  # The remaining ORCIDs are omitted rather than guessed: a wrong one is worse
+  # than none. Add `orcid: https://orcid.org/...` under an author once known.
   - family-names: Arjampudi
     given-names: Dhavan
     affiliation: Andhra University, Visakhapatnam, India
     email: dhavanarjampudi99@gmail.com
+    orcid: https://orcid.org/0009-0009-7031-288X
   - family-names: Ramana
     given-names: K. Venkata
     affiliation: Andhra University, Visakhapatnam, India

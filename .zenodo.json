@@ -8,7 +8,8 @@
   "creators": [
     {
       "name": "Arjampudi, Dhavan",
-      "affiliation": "Andhra University, Visakhapatnam, India"
+      "affiliation": "Andhra University, Visakhapatnam, India",
+      "orcid": "0009-0009-7031-288X"
     },
     {
       "name": "Ramana, K. Venkata",
@@ -36,7 +37,7 @@
     "QR-UOV",
     "SNOVA"
   ],
-  "notes": "Add an ORCID to each creator before the first release; Zenodo links them to author profiles. Once the article has a DOI, add it to related_identifiers with relation isSupplementTo and cut a new release so the deposit points at the paper. This file is read by Zenodo's GitHub integration at release time, so it must be committed before the tag.",
+  "notes": "Three of the four creators have no ORCID here; add them and cut a new version if they are registered later. Once the article has a DOI, add it to related_identifiers with relation isSupplementTo and cut a new release so the deposit points at the paper. This file is read by Zenodo's GitHub integration at release time, so it must be committed before the tag.",
   "related_identifiers": [
     {
       "identifier": "https://github.com/Dhavan99/multivariate-estimate-audit",
