@@ -44,11 +44,25 @@ The estimator is the Python standard library and nothing else. No numpy, no
 computer-algebra system, no network access, nothing to pin.
 
     make verify     # regenerate the CSVs and diff them against what is committed
-    make test       # the suite pinning every numerical claim (needs pytest)
+    make test       # the suite pinning the cost formulas (needs pytest)
+    make figures    # regenerate the article's tables and figures under generated/
 
 `make verify` is the one that matters: it rebuilds all three CSVs in a temporary
 directory and compares them byte for byte with the committed files. If it
 passes, nothing here was transcribed by hand.
+
+`make figures` is the other half of that claim. It writes the article's tables
+and figures as LaTeX fragments, from this estimator, so what the article prints
+can be checked against what the code computes.
+
+Both take a few minutes: the QR-UOV sweeps search a large parameter space, and
+the estimator is deliberately unoptimised so that it reads like the formulas it
+transcribes.
+
+The test suite here covers the cost formulas themselves — the reading of each
+specification, the offset brackets, the internal optimisation parameters. The
+tests that pin the article's *prose* against these numbers live with the article,
+since they have nothing to read here.
 
 ## What is in it
 
@@ -58,7 +72,7 @@ passes, nothing here was transcribed by hand.
     data/COLUMNS.md                  column-by-column documentation, and how the
                                      per-entry and per-column readings differ
     src/pqcrypt/                     the estimator that produces all of it
-    tests/                           the suite pinning every numerical claim
+    tests/                           the suite pinning the cost formulas
 
 Read `data/COLUMNS.md` before drawing totals from `audited-entries.csv`. Two
 fields carry different verdicts on purpose: `entry_verdict` compares one
